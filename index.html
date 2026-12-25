@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kedhareswari Sweet Shop | కేదారేశ్వరి స్వీట్ షాప్ - Traditional Sweets, Savouries & Direct Online Orders</title>
+  <meta name="description" content="Kedhareswari Sweet Shop (కేదారేశ్వరి స్వీట్ షాప్), Vetlapalem. Authentic Andhra traditional sweets, pure ghee delights, spicy karalu, bulk function orders, door delivery, and direct online ordering.">
+  <meta name="theme-color" content="#3d0710">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Outfit:wght@300;400;500;600;700;800&family=Ramabhadra&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- TOP ANNOUNCEMENT BAR -->
+  <div class="announcement-bar">
+    <div class="marquee-track">
+      <span>✨ 100% Pure Ghee & Natural Ingredients • స్వచ్ఛమైన నెయ్యి & నాణ్యమైన మిఠాయిలు ✨</span>
+      <span>🛵 Door Delivery Available Across Kakinada & Surrounding Mandals ✨</span>
+      <span>🎉 Bulk Orders & Wedding Sweet Boxes Undertaken (అన్ని రకముల ఆర్డర్స్ చేయబడును) ✨</span>
+      <span>📞 Call & WhatsApp: 9154799444 / 7386132183 ✨</span>
+    </div>
+  </div>
+
+  <!-- MAIN NAVIGATION -->
+  <header class="topbar">
+    <div class="brand-container">
+      <a href="#home" class="brand-link">
+        <div class="brand-logo-badge">
+          <span class="emblem-icon">👑</span>
+        </div>
+        <div class="brand-names">
+          <span class="brand-telugu">కేదారేశ్వరి స్వీట్ షాప్</span>
+          <span class="brand-english">KEDHARESWARI <span class="brand-sub">SWEET SHOP</span></span>
+        </div>
+      </a>
+    </div>
+
+    <nav class="desktop-nav">
+      <a href="#home" class="nav-item active">Home</a>
+      <a href="#menu" class="nav-item">Sweets & Hot Menu</a>
+      <a href="#booking" class="nav-item">Order Now</a>
+      <a href="#delivery-info" class="nav-item">Delivery Rates</a>
+      <a href="#about" class="nav-item">About Us</a>
+      <a href="#contact" class="nav-item">Contact</a>
+      <a href="admin.html" class="nav-item admin-nav-link">🔒 Admin</a>
+    </nav>
+
+    <div class="header-actions">
+      <!-- Quick Call -->
+      <a href="tel:9154799444" class="action-btn call-action" title="Call Us">
+        <span class="btn-icon">📞</span>
+        <span class="btn-text">9154799444</span>
+      </a>
+
+      <!-- Cart Trigger Button -->
+      <button id="cartTrigger" class="action-btn cart-action" title="View Cart">
+        <span class="cart-icon-wrap">
+          <span class="btn-icon">🛒</span>
+          <span class="cart-count-badge" id="cartCount">0</span>
+        </span>
+        <span class="cart-amount-text" id="headerCartTotal">₹0</span>
+      </button>
+
+      <!-- Mobile Menu Toggle -->
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Navigation Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- MOBILE NAVIGATION DRAWER -->
+  <div class="mobile-nav-drawer" id="mobileDrawer">
+    <div class="mobile-drawer-header">
+      <div class="brand-telugu">కేదారేశ్వరి స్వీట్ షాప్</div>
+      <button class="close-drawer-btn" id="closeDrawerBtn">&times;</button>
+    </div>
+    <nav class="mobile-nav-links">
+      <a href="#home" class="mobile-nav-link">🏠 Home</a>
+      <a href="#menu" class="mobile-nav-link">🍬 Sweets & Savouries Menu</a>
+      <a href="#booking" class="mobile-nav-link">📝 Place Direct Order</a>
+      <a href="#delivery-info" class="mobile-nav-link">🛵 Travelling & Delivery Charges</a>
+      <a href="#about" class="mobile-nav-link">✨ About Shop</a>
+      <a href="#contact" class="mobile-nav-link">📞 Contact & Map</a>
+      <a href="admin.html" class="mobile-nav-link">🔒 Admin Login</a>
+    </nav>
+    <div class="mobile-drawer-footer">
+      <a href="tel:9154799444" class="btn gold wide">📞 Call: 9154799444</a>
+      <a href="https://wa.me/919154799444" target="_blank" class="btn whatsapp wide">💬 WhatsApp Chat</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section id="home" class="hero-section">
+      <div class="hero-background-art">
+        <div class="hero-glow-orb hero-glow-1"></div>
+        <div class="hero-glow-orb hero-glow-2"></div>
+      </div>
+      
+      <div class="hero-container">
+        <div class="hero-content">
+          <div class="hero-tag-pill">
+            <span class="pill-sparkle">✨</span> PURE TASTE • PURE HAPPINESS
+          </div>
+          
+          <h1 class="hero-title">
+            <span class="telugu-headline">నాణ్యతలో నమ్మకం</span>
+            <span class="gold-headline">మీ ఆదరణే మా విజయం</span>
+            <span class="english-sub">KEDHARESWARI SWEET SHOP</span>
+          </h1>
+
+          <p class="hero-description">
+            Experience the royal authentic taste of Andhra's finest traditional sweets, pure ghee delicacies, and crunchy savory snacks. Freshly prepared in Vetlapalem for weddings, festive celebrations, and your daily sweet cravings.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#menu" class="btn gold btn-lg pulse-hover">
+              <span>🛍️ Explore Menu & Order</span>
+            </a>
+            <button id="viewMenuCardModalBtn" class="btn glass btn-lg">
+              <span>📜 View Menu Card</span>
+            </button>
+          </div>
+
+          <!-- Feature Highlights Grid -->
+          <div class="hero-pillars">
+            <div class="pillar-card">
+              <span class="pillar-icon">🌿</span>
+              <div>
+                <b>స్వచ్ఛమైన పదార్ధాలు</b>
+                <small>100% Pure Ingredients</small>
+              </div>
+            </div>
+            <div class="pillar-card">
+              <span class="pillar-icon">🏆</span>
+              <div>
+                <b>ఉత్తమమైన నాణ్యత</b>
+                <small>Supreme Quality & Taste</small>
+              </div>
+            </div>
+            <div class="pillar-card">
+              <span class="pillar-icon">❤️</span>
+              <div>
+                <b>ప్రేమతో తయారు</b>
+                <small>Handcrafted with Care</small>
+              </div>
+            </div>
+            <div class="pillar-card">
+              <span class="pillar-icon">🛵</span>
+              <div>
+                <b>డోర్ డెలివరీ</b>
+                <small>Door Delivery Available</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-poster-frame">
+            <img src="images/shop-banner.jpg" alt="Kedhareswari Sweet Shop Banner" class="hero-poster-img" id="heroPosterImg">
+            <div class="poster-overlay-badge">
+              <span class="badge-icon">🎊</span>
+              <span>అన్ని రకముల ఆర్డర్స్ చేయబడును<br><small>Bulk & Function Orders Welcome</small></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUST STRIP -->
+    <section class="trust-strip">
+      <div class="trust-item">
+        <span class="trust-icon">🥛</span>
+        <div>
+          <h4>Pure Ghee Sweets</h4>
+          <p>Made with premium pure desi ghee</p>
+        </div>
+      </div>
+      <div class="trust-item">
+        <span class="trust-icon">🛵</span>
+        <div>
+          <h4>Travelling / Home Delivery</h4>
+          <p>Free delivery up to 15 km • Flat ₹50 above 15 km</p>
+        </div>
+      </div>
+      <div class="trust-item">
+        <span class="trust-icon">✅</span>
+        <div>
+          <h4>Direct Online Ordering</h4>
+          <p>Order directly in just a few clicks</p>
+        </div>
+      </div>
+      <div class="trust-item">
+        <span class="trust-icon">📋</span>
+        <div>
+          <h4>Quick Shop Confirmation</h4>
+          <p>Our team receives and confirms every order</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU SECTION -->
+    <section id="menu" class="section menu-section">
+      <div class="section-header">
+        <div class="section-badge">
+          <span>🍬 OUR DELICIOUS MENU</span>
+        </div>
+        <h2 class="section-title">
+          Traditional Sweets & Savouries
+          <span class="section-title-telugu">స్వీట్స్ & హాట్ ఐటమ్స్ లిస్ట్</span>
+        </h2>
+        <p class="section-subtitle">
+          Select items with your desired weight (250g, 500g, 1kg, etc.) and add them to your cart. All prices are per kg as per our official menu card.
+        </p>
+      </div>
+
+      <!-- Search and Filter Controls -->
+      <div class="menu-controls-wrapper">
+        <div class="search-box-wrap">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="menuSearch" placeholder="Search sweets, hot snacks, kaja, laddu, cashew acchu, mixture..." aria-label="Search Menu">
+          <button id="clearSearchBtn" class="clear-search-btn" style="display:none;">&times;</button>
+        </div>
+
+        <div class="category-pills" id="categoryPills">
+          <button class="cat-pill active" data-category="all">
+            <span class="cat-icon">🌟</span> All Items (<span id="countAll">27</span>)
+          </button>
+          <button class="cat-pill" data-category="ghee">
+            <span class="cat-icon">🥮</span> Pure Ghee & Milk Sweets
+          </button>
+          <button class="cat-pill" data-category="bellam">
+            <span class="cat-icon">🍬</span> Bellam & Jaggery Specials
+          </button>
+          <button class="cat-pill" data-category="syrup">
+            <span class="cat-icon">🍯</span> Juicy & Syrup Delights
+          </button>
+          <button class="cat-pill" data-category="savouries">
+            <span class="cat-icon">🌶️</span> Hot & Crispy Karalu
+          </button>
+        </div>
+      </div>
+
+      <!-- Menu Items Grid -->
+      <div class="menu-grid" id="menuGrid">
+        <!-- Injected dynamically via script.js -->
+      </div>
+
+
+    </section>
+
+    <!-- DIRECT ORDERING SECTION -->
+    <section id="booking" class="section booking-section">
+      <div class="section-header">
+        <div class="section-badge">
+          <span>📝 DIRECT ONLINE ORDER</span>
+        </div>
+        <h2 class="section-title">
+          Place Your Order Directly
+          <span class="section-title-telugu">మీ ఆర్డర్ నేరుగా నమోదు చేసుకోండి</span>
+        </h2>
+        <p class="section-subtitle">
+          Choose your items and delivery option, review your total bill, and submit your order directly. Our team receives your order right away and confirms it with you.
+        </p>
+      </div>
+
+      <div class="booking-master-layout">
+        <!-- Left: Customer Details & Items Form -->
+        <div class="booking-form-col">
+          <div class="booking-card form-card">
+            <div class="card-head">
+              <span class="card-icon">👤</span>
+              <div>
+                <h3>1. Customer & Delivery Information</h3>
+                <small>Enter your contact details and delivery location</small>
+              </div>
+            </div>
+
+            <form id="bookingForm" novalidate>
+              <div class="form-grid-2">
+                <div class="form-group">
+                  <label for="custName">Customer Name / పేరు <span class="req">*</span></label>
+                  <input type="text" id="custName" required placeholder="e.g. Ramesh Varma" class="form-input">
+                </div>
+
+                <div class="form-group">
+                  <label for="custPhone">Mobile Number / ఫోన్ నంబర్ <span class="req">*</span></label>
+                  <div class="phone-input-wrap">
+                    <span class="country-prefix">+91</span>
+                    <input type="tel" id="custPhone" required pattern="[0-9]{10}" maxlength="10" placeholder="10-digit mobile number" class="form-input">
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-grid-2">
+                <div class="form-group">
+                  <label for="eventDate">Order / Delivery Date <span class="req">*</span></label>
+                  <input type="date" id="eventDate" required class="form-input">
+                </div>
+
+                <div class="form-group">
+                  <label for="timeSlot">Preferred Time Slot</label>
+                  <select id="timeSlot" class="form-input">
+                    <option value="Morning (9 AM - 12 PM)">Morning (9:00 AM - 12:00 PM)</option>
+                    <option value="Afternoon (12 PM - 4 PM)">Afternoon (12:00 PM - 4:00 PM)</option>
+                    <option value="Evening (4 PM - 9 PM)" selected>Evening (4:00 PM - 9:00 PM)</option>
+                    <option value="Urgent / Anytime">Urgent / Earliest Possible</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-grid-2">
+                <div class="form-group">
+                  <label for="occasionType">Occasion / Event Type</label>
+                  <select id="occasionType" class="form-input">
+                    <option value="Regular / Daily Treat">Regular / Family Sweet Treat</option>
+                    <option value="Festival Celebration">Festival (Sankranti / Diwali / Ugadi / Vinayaka Chavithi)</option>
+                    <option value="Wedding / Reception">Wedding / Pelli Sweet Boxes</option>
+                    <option value="Pooja / Housewarming">Pooja / Gruhapravesam</option>
+                    <option value="Birthday / Anniversary">Birthday / Anniversary Party</option>
+                    <option value="Bulk Function Order">Bulk Function Order</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="fulfilmentType">Delivery Mode <span class="req">*</span></label>
+                  <select id="fulfilmentType" class="form-input highlight-select">
+                    <option value="delivery">🛵 Door Delivery (Travelling Charge applies)</option>
+                    <option value="pickup">🏪 Self Pickup from Shop (Vetlapalem - Free)</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- DELIVERY DETAILS BLOCK -->
+              <div class="delivery-details-box" id="deliveryDetailsBox">
+                <h4 class="box-title">
+                  <span>🛵 Home Delivery & Travelling Charge Calculator</span>
+                </h4>
+
+                <div class="form-group">
+                  <label for="deliveryAddress">Complete Delivery Address & Landmark <span class="req">*</span></label>
+                  <textarea id="deliveryAddress" rows="2" class="form-input" placeholder="House/Flat No, Street, Landmark, Town/Village, Pincode..."></textarea>
+                </div>
+
+                <!-- Quick Location Selectors -->
+                <div class="quick-locations-wrap">
+                  <label class="small-label">Quick Distance Helper (Click your nearby town):</label>
+                  <div class="location-chips" id="locationChips">
+                    <button type="button" class="loc-chip" data-km="2" data-name="Vetlapalem (Local)">Vetlapalem (2 km • Free)</button>
+                    <button type="button" class="loc-chip" data-km="5" data-name="Samarlakota">Samarlakota (5 km • Free)</button>
+                    <button type="button" class="loc-chip" data-km="8" data-name="Peddapuram">Peddapuram (8 km • Free)</button>
+                    <button type="button" class="loc-chip" data-km="18" data-name="Kakinada City">Kakinada (18 km • ₹50)</button>
+                    <button type="button" class="loc-chip" data-km="16" data-name="Pithapuram">Pithapuram (16 km • ₹50)</button>
+                    <button type="button" class="loc-chip" data-km="18" data-name="Biccavolu">Biccavolu (18 km • ₹50)</button>
+                  </div>
+                </div>
+
+                <div class="distance-input-row">
+                  <div class="form-group dist-field">
+                    <label for="travelDistance">Approx. Distance from Vetlapalem Shop (km):</label>
+                    <div class="dist-input-addon">
+                      <input type="number" id="travelDistance" min="0" max="250" step="1" value="5" class="form-input">
+                      <span class="unit-tag">KM</span>
+                    </div>
+                  </div>
+                  <div class="dist-rate-notice">
+                    <div class="rate-badge">Rate: Free (&le; 15 km) | ₹50 (&gt; 15 km)</div>
+                    <small>Free delivery up to 15 km. Flat ₹50 charge for distances above 15 km (entire order).</small>
+                  </div>
+                </div>
+              </div>
+
+              <!-- SELECTED ITEMS IN FORM -->
+              <div class="order-items-builder">
+                <div class="builder-head">
+                  <h3>2. Items in Your Order</h3>
+                  <button type="button" class="btn-sm gold-subtle" id="addNewItemRowBtn">+ Add Item</button>
+                </div>
+                
+                <div class="items-table-header">
+                  <span>Item Name</span>
+                  <span>Weight / Quantity</span>
+                  <span>Price</span>
+                  <span>Action</span>
+                </div>
+
+                <div id="dynamicOrderItemsList" class="order-rows-container">
+                  <!-- Rows injected by script.js -->
+                </div>
+
+                <!-- Packaging Selection -->
+                <div class="packaging-selector-box">
+                  <label class="packaging-title">🎁 Select Packaging Type:</label>
+                  <div class="packaging-options">
+                    <label class="pack-option active">
+                      <input type="radio" name="packaging" value="0" checked>
+                      <span class="pack-info">
+                        <b>Standard Sweet Box</b>
+                        <small>Fresh & Hygienic (Free)</small>
+                      </span>
+                      <span class="pack-price">₹0</span>
+                    </label>
+                    <label class="pack-option">
+                      <input type="radio" name="packaging" value="50">
+                      <span class="pack-info">
+                        <b>Premium Gift Box</b>
+                        <small>Golden Festive Box</small>
+                      </span>
+                      <span class="pack-price">+₹50</span>
+                    </label>
+                    <label class="pack-option">
+                      <input type="radio" name="packaging" value="100">
+                      <span class="pack-info">
+                        <b>Royal Wedding Sweet Tin</b>
+                        <small>Airtight Royal Container</small>
+                      </span>
+                      <span class="pack-price">+₹100</span>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="form-group special-notes-group">
+                  <label for="specialInstructions">Special Instructions / Custom Notes</label>
+                  <textarea id="specialInstructions" rows="2" class="form-input" placeholder="e.g., Mix 250g each in separate boxes, extra crispy mixture, wedding gift ribbon, etc."></textarea>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <!-- Right: Real-time Order Summary & Direct Submit Action -->
+        <div class="booking-summary-col">
+          <div class="booking-card summary-card sticky-card">
+            <div class="card-head royal-head">
+              <span class="card-icon">🧾</span>
+              <div>
+                <h3>Order Summary</h3>
+                <small>Review your items & order directly</small>
+              </div>
+            </div>
+
+            <div class="bill-breakdown">
+              <div class="bill-line">
+                <span>Items Subtotal (<span id="totalItemsCountLabel">0</span> items)</span>
+                <b id="billSubtotal">₹0</b>
+              </div>
+              <div class="bill-line" id="billDeliveryRow">
+                <span>Travelling / Delivery Charge (<span id="billDistanceLabel">5 km</span>)</span>
+                <b id="billTravelCharge">₹0 (Free)</b>
+              </div>
+              <div class="bill-line" id="billPackagingRow">
+                <span>Packaging Box</span>
+                <b id="billPackaging">₹0 (Free)</b>
+              </div>
+              <div class="bill-line grand-total-line">
+                <span>Grand Total (మొత్తం ధర)</span>
+                <b id="billGrandTotal" class="gold-amount">₹0</b>
+              </div>
+            </div>
+
+            <!-- Direct Order Info -->
+            <div class="direct-order-info-box">
+              <div class="direct-order-head">
+                <span class="direct-order-icon">✅</span>
+                <div>
+                  <b>Quick Direct Ordering</b>
+                  <small>Simple 3-Step Order Process</small>
+                </div>
+              </div>
+              <ul class="direct-order-steps">
+                <li>1. Submit your order directly with one click</li>
+                <li>2. Your order details go straight to our shop team</li>
+                <li>3. We confirm preparation & delivery with you</li>
+              </ul>
+            </div>
+
+            <!-- ACTION BUTTONS: PLACE ORDER DIRECTLY & PRINT SLIP -->
+            <div class="booking-actions-group">
+              <button type="button" id="placeOrderBtn" class="btn gold wide btn-xl pulse-order-btn">
+                <span class="btn-icon">✅</span>
+                <span>Place Order Directly</span>
+              </button>
+              
+              <button type="button" id="previewBillModalBtn" class="btn outline-dark wide">
+                <span>📄 Preview & Print Order Slip</span>
+              </button>
+            </div>
+
+            <div class="booking-guarantee-note">
+              <span>📋 <b>Instant Confirmation:</b> Once you place your order, you'll receive an Order ID and your complete order details will be received immediately by our shop team for confirmation.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRAVELLING & DELIVERY CHARGES INFO SECTION -->
+    <section id="delivery-info" class="section delivery-rates-section">
+      <div class="section-header">
+        <div class="section-badge">
+          <span>🛵 DELIVERY & TRAVEL POLICIES</span>
+        </div>
+        <h2 class="section-title">
+          Travelling Charges & Delivery Service
+          <span class="section-title-telugu">డోర్ డెలివరీ & ప్రయాణ ఛార్జీలు</span>
+        </h2>
+        <p class="section-subtitle">
+          We deliver fresh sweets and hot snacks right to your doorstep or function venue across Kakinada District.
+        </p>
+      </div>
+
+      <div class="delivery-rates-grid">
+        <div class="rate-info-card">
+          <div class="rate-card-icon">🛵</div>
+          <h3>Local Home Delivery</h3>
+          <div class="rate-highlight">FREE (&le; 15 km) | ₹50 (&gt; 15 km)</div>
+          <p>Distance is calculated from our sweet shop at <b>మొక్క రవి చెట్టు సెంటర్, వేట్లపాలెం (Mokka Ravi Chettu Center, Vetlapalem)</b>. Clear and transparent pricing.</p>
+          <ul class="rate-feature-list">
+            <li>✓ Free pickup from Vetlapalem shop</li>
+            <li>✓ Up to 15 km (Vetlapalem, Samarlakota, Peddapuram, etc.): FREE Delivery</li>
+            <li>✓ Above 15 km (Kakinada, Pithapuram, Biccavolu, etc.): Flat ₹50 for entire order</li>
+          </ul>
+        </div>
+
+        <div class="rate-info-card featured-rate-card">
+          <div class="popular-tag">BEST FOR EVENTS</div>
+          <div class="rate-card-icon">🎊</div>
+          <h3>Bulk & Function Orders</h3>
+          <div class="rate-highlight">Special Delivery Support</div>
+          <p>Organizing a wedding, reception, housewarming, or temple pooja? We provide dedicated delivery boxes.</p>
+          <ul class="rate-feature-list">
+            <li>✓ Custom Sweet Box Packing (250g / 500g boxes)</li>
+            <li>✓ Wedding Sweet Thalis & Tins</li>
+            <li>✓ Free delivery support on orders above ₹10,000</li>
+            <li>✓ Scheduled morning/evening delivery on your event day</li>
+          </ul>
+        </div>
+
+        <div class="rate-info-card">
+          <div class="rate-card-icon">✅</div>
+          <h3>Direct Order Process</h3>
+          <div class="rate-highlight">Simple & Fast</div>
+          <p>Order fresh sweets online in seconds—our team receives your order directly and confirms personally.</p>
+          <ul class="rate-feature-list">
+            <li>✓ Place your order directly from the website</li>
+            <li>✓ Order details reach our shop team immediately</li>
+            <li>✓ We confirm preparation & delivery timing</li>
+            <li>✓ Receive your order fresh on your chosen date</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT US SECTION -->
+    <section id="about" class="section about-section">
+      <div class="about-grid">
+        <div class="about-images-col">
+          <div class="about-main-img-wrap">
+            <img src="images/shop-banner.jpg" alt="Kedhareswari Sweet Shop Poster" class="about-banner-img">
+            <div class="experience-badge">
+              <span class="exp-num">100%</span>
+              <span class="exp-text">Pure Taste & Happiness</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-text-col">
+          <div class="section-badge">
+            <span>✨ ABOUT OUR SHOP</span>
+          </div>
+          <h2 class="about-title">
+            కేదారేశ్వరి స్వీట్ షాప్
+            <span class="about-sub-title">Kedhareswari Sweet Shop • Vetlapalem</span>
+          </h2>
+          <p class="about-lead">
+            <b>"నాణ్యత మా సంప్రదాయం... రుచి మా గుర్తింపు"</b> — Quality is Our Tradition, Taste is Our Identity.
+          </p>
+          <p class="about-desc">
+            At Kedhareswari Sweet Shop, every delicacy is crafted following age-old traditional recipes using 100% pure desi ghee, organic jaggery, whole cashews, and the freshest milk. From rich <b>Cashew Acchu</b>, traditional <b>Sunnundalu</b>, pure ghee <b>Mysore Pak</b>, and juicy <b>Kakinada Kaja</b> to crunchy <b>Mixture</b> and <b>Chegodilu</b>, we bring authentic flavours to your family.
+          </p>
+
+          <div class="shop-address-card">
+            <div class="addr-icon">📍</div>
+            <div class="addr-details">
+              <b>షాప్ చిరునామా (Shop Address):</b>
+              <p>మొక్క రవి చెట్టు సెంటర్, వేట్లపాలెం - 533434,<br>సామర్లకోట మండలం, కాకినాడ జిల్లా, ఆంధ్రప్రదేశ్.<br><small style="color:var(--text-muted);">Mokka Ravi Chettu Center, Vetlapalem - 533434, Samarlakota Mandal, Kakinada District.</small></p>
+              <a href="https://www.google.com/maps/place/kedhareswari+sweet+shop/@17.0249875,82.1353933,18.72z/data=!4m15!1m8!3m7!1s0x3a3786a3bd8928b1:0x70240b09a8e752f6!2sVetlapalem,+Andhra+Pradesh!3b1!8m2!3d17.0226875!4d82.1305609!16s%2Fg%2F1tf0p0tz!3m5!1s0x3a3787232f708871:0x7f474f4b337470ff!8m2!3d17.0241378!4d82.136383!16s%2Fg%2F11zxndvkbv?entry=ttu&g_ep=EgoyMDI2MDkxMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="maps-link">
+                <span>🗺️ View Exact Location on Google Maps &rarr;</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-quick-badges">
+            <div class="quick-badge">
+              <span>📞 Phone 1:</span>
+              <a href="tel:9154799444"><b>9154799444</b></a>
+            </div>
+            <div class="quick-badge">
+              <span>📞 Phone 2:</span>
+              <a href="tel:7386132183"><b>7386132183</b></a>
+            </div>
+            <div class="quick-badge insta-badge">
+              <span>📸 Instagram:</span>
+              <a href="https://instagram.com/kedhareswari_sweet_shop" target="_blank"><b>@kedhareswari_sweet_shop</b></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer id="contact" class="site-footer">
+    <div class="footer-top-grid">
+      <div class="footer-col brand-col">
+        <div class="footer-brand">
+          <span class="f-emblem">👑</span>
+          <div>
+            <h3>కేదారేశ్వరి స్వీట్ షాప్</h3>
+            <span class="f-sub">KEDHARESWARI SWEET SHOP</span>
+          </div>
+        </div>
+        <p class="footer-tagline">"Pure Taste... Pure Happiness..."<br>అన్ని రకముల ఆర్డర్స్ చేయబడును. Traditional sweets, hot savouries, and wedding sweet boxes.</p>
+        <div class="footer-social-links">
+          <a href="https://wa.me/919154799444" target="_blank" class="social-btn" title="WhatsApp">💬 WhatsApp</a>
+          <a href="tel:9154799444" class="social-btn" title="Phone Call">📞 Call Shop</a>
+          <a href="https://instagram.com/kedhareswari_sweet_shop" target="_blank" class="social-btn" title="Instagram">📸 Instagram</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-heading">Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#menu">Sweets & Hot Menu</a></li>
+          <li><a href="#booking">Place Direct Order</a></li>
+          <li><a href="#delivery-info">Travelling Charges</a></li>
+          <li><a href="#about">About Our Shop</a></li>
+          <li><a href="admin.html">Admin Login</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-heading">Popular Sweets</h4>
+        <ul class="footer-links">
+          <li><a href="#menu">Cashew Acchu (జీడిపప్పు అచ్చు)</a></li>
+          <li><a href="#menu">Sunnundalu (సున్నుండలు)</a></li>
+          <li><a href="#menu">Pure Ghee Mysore Pak (మైసూర్ పాక్)</a></li>
+          <li><a href="#menu">Palakova & Kalakhand</a></li>
+          <li><a href="#menu">Kakinada Kaja & Ariselu</a></li>
+          <li><a href="#menu">Special Mixture & Karapu Boondi</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-heading">Shop Location & Contact</h4>
+        <div class="footer-contact-info">
+          <p><b>📍 చిరునామా (Shop Address):</b><br><a href="https://www.google.com/maps/place/kedhareswari+sweet+shop/@17.0249875,82.1353933,18.72z/data=!4m15!1m8!3m7!1s0x3a3786a3bd8928b1:0x70240b09a8e752f6!2sVetlapalem,+Andhra+Pradesh!3b1!8m2!3d17.0226875!4d82.1305609!16s%2Fg%2F1tf0p0tz!3m5!1s0x3a3787232f708871:0x7f474f4b337470ff!8m2!3d17.0241378!4d82.136383!16s%2Fg%2F11zxndvkbv?entry=ttu&g_ep=EgoyMDI2MDkxMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" style="color:var(--gold-primary); text-decoration:underline;">మొక్కురావి చెట్టు సెంటర్, వేట్లపాలెం - 533434,<br>సామర్లకోట మండలం, కాకినాడ జిల్లా, ఆంధ్రప్రదేశ్.</a></p>
+          <p><b>📞 Phone:</b> 9154799444 / 7386132183</p>
+          <p><b>⏰ Hours:</b> 7:00 AM - 10:00 PM (All 7 Days)</p>
+          <p style="margin-top:8px;"><a href="https://www.google.com/maps/place/kedhareswari+sweet+shop/@17.0249875,82.1353933,18.72z/data=!4m15!1m8!3m7!1s0x3a3786a3bd8928b1:0x70240b09a8e752f6!2sVetlapalem,+Andhra+Pradesh!3b1!8m2!3d17.0226875!4d82.1305609!16s%2Fg%2F1tf0p0tz!3m5!1s0x3a3787232f708871:0x7f474f4b337470ff!8m2!3d17.0241378!4d82.136383!16s%2Fg%2F11zxndvkbv?entry=ttu&g_ep=EgoyMDI2MDkxMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="social-btn" title="Open Google Maps Location">🗺️ Open Map Location</a></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 <b>Kedhareswari Sweet Shop (కేదారేశ్వరి స్వీట్ షాప్)</b>. All Rights Reserved. Crafted for pure taste.</p>
+      <div class="footer-badges">
+        <span>✅ Pure Ghee Certified</span>
+        <span>✅ Door Delivery</span>
+        <span>✅ Direct Online Order</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING BOTTOM QUICK CART BAR (MOBILE & DESKTOP) -->
+  <div class="floating-cart-bar" id="floatingCartBar">
+    <div class="floating-cart-inner">
+      <div class="float-cart-info" id="floatingCartInfo">
+        <span class="float-cart-icon">🛒</span>
+        <div class="float-cart-text">
+          <span class="float-items-count"><b id="floatCount">0</b> items</span>
+          <span class="float-total-price" id="floatTotal">₹0</span>
+        </div>
+      </div>
+      <div class="float-cart-buttons">
+        <button class="btn gold btn-sm" id="floatViewCartBtn">View Cart</button>
+        <a href="#booking" class="btn gold btn-sm" id="floatBookBtn">Order Now &rarr;</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- SLIDE-OUT CART DRAWER -->
+  <div class="cart-drawer-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-drawer-header">
+      <div class="cart-drawer-title">
+        <span>🛒 Your Sweet Cart</span>
+        <small id="drawerItemCount">0 items</small>
+      </div>
+      <button class="close-cart-btn" id="closeCartDrawerBtn">&times;</button>
+    </div>
+
+    <div class="cart-drawer-body" id="cartDrawerBody">
+      <!-- Cart items injected here -->
+      <div class="empty-cart-state" id="emptyCartState">
+        <div class="empty-icon">🍬</div>
+        <h4>Your cart is empty</h4>
+        <p>Explore our delicious sweets and hot savouries to add your favorites!</p>
+        <a href="#menu" class="btn gold btn-sm" id="emptyExploreBtn">Explore Menu</a>
+      </div>
+    </div>
+
+    <div class="cart-drawer-footer" id="cartDrawerFooter">
+      <div class="drawer-subtotal-row">
+        <span>Items Subtotal:</span>
+        <b id="drawerSubtotal">₹0</b>
+      </div>
+      <p class="drawer-notice">Travelling charge calculated at checkout.</p>
+      <a href="#booking" class="btn gold wide" id="drawerCheckoutBtn">
+        <span>Proceed to Place Order &rarr;</span>
+      </a>
+    </div>
+  </aside>
+
+  <!-- MODAL: ORIGINAL MENU CARD & POSTER LIGHTBOX -->
+  <div class="modal-overlay" id="imageLightboxModal">
+    <div class="modal-dialog image-modal-dialog">
+      <button class="modal-close-btn" id="closeLightboxBtn">&times;</button>
+      <div class="lightbox-tabs">
+        <button class="tab-btn active" id="tabMenuCard">📜 Menu Card</button>
+        <button class="tab-btn" id="tabShopPoster">🎊 Shop Poster</button>
+      </div>
+      <div class="lightbox-img-wrapper">
+        <img src="images/menu-card.jpg" alt="Menu Card" id="lightboxImg">
+      </div>
+      <div class="lightbox-footer">
+        <span id="lightboxCaption">Kedhareswari Sweet Shop - Official Menu Card with Prices</span>
+        <a href="images/menu-card.jpg" target="_blank" download="Kedhareswari-Sweet-Shop-Menu.jpg" class="btn gold-subtle btn-sm" id="downloadModalImgBtn">⬇️ Download Image</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: DIGITAL BILL & INVOICE PREVIEW -->
+  <div class="modal-overlay" id="billReceiptModal">
+    <div class="modal-dialog receipt-modal-dialog">
+      <div class="modal-header">
+        <h3>📄 Order Receipt Preview</h3>
+        <button class="modal-close-btn" id="closeReceiptModalBtn">&times;</button>
+      </div>
+      <div class="modal-body receipt-printable-area" id="printableReceiptArea">
+        <div class="receipt-paper">
+          <div class="receipt-header">
+            <div class="receipt-shop-title">కేదారేశ్వరి స్వీట్ షాప్</div>
+            <div class="receipt-shop-sub">KEDHARESWARI SWEET SHOP</div>
+            <div class="receipt-shop-addr">మొక్క రవి చెట్టు సెంటర్, వేట్లపాలెం - 533434<br>సామర్లకోట మండలం, కాకినాడ జిల్లా<br>Phone: 9154799444 / 7386132183</div>
+            <div class="receipt-divider">================================</div>
+            <div class="receipt-order-meta">
+              <div><b>Receipt #:</b> <span id="recOrderId">KSS-2026-001</span></div>
+              <div><b>Date:</b> <span id="recDate"></span></div>
+              <div><b>Customer:</b> <span id="recCustomer">-</span></div>
+              <div><b>Phone:</b> <span id="recPhone">-</span></div>
+              <div><b>Fulfilment:</b> <span id="recFulfilment">-</span></div>
+              <div id="recAddressRow"><b>Address:</b> <span id="recAddress">-</span></div>
+            </div>
+            <div class="receipt-divider">--------------------------------</div>
+          </div>
+
+          <div class="receipt-items-list" id="recItemsList">
+            <!-- Injected by script -->
+          </div>
+
+          <div class="receipt-divider">--------------------------------</div>
+          <div class="receipt-totals-table">
+            <div><span>Items Subtotal:</span> <b id="recSubtotal">₹0</b></div>
+            <div id="recTravelRow"><span>Travelling Charge:</span> <b id="recTravel">₹0</b></div>
+            <div id="recPackRow"><span>Packaging Box:</span> <b id="recPackaging">₹0</b></div>
+            <div class="receipt-grand-row"><span>GRAND TOTAL:</span> <b id="recGrandTotal">₹0</b></div>
+            <div class="receipt-status-row"><span>Order Status:</span> <b id="recStatus">Pending Confirmation</b></div>
+          </div>
+
+          <div class="receipt-divider">================================</div>
+          <div class="receipt-footer-notes">
+            <p>Thank you for choosing Kedhareswari Sweet Shop!</p>
+            <p>నాణ్యతలో నమ్మకం • మీ ఆదరణే మా విజయం</p>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn gold" id="printReceiptBtn">🖨️ Print / Save PDF Slip</button>
+        <button class="btn whatsapp" id="modalPlaceOrderBtn">✅ Place Order Directly</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: DIRECT ORDER CONFIRMATION -->
+  <div class="modal-overlay" id="orderSuccessModal">
+    <div class="modal-dialog success-modal-dialog">
+      <button class="modal-close-btn" id="closeSuccessModalBtn">&times;</button>
+      <div class="success-modal-body">
+        <div class="success-icon-circle">✅</div>
+        <h3>Order Placed Successfully!</h3>
+        <p class="success-sub">మీ ఆర్డర్ విజయవంతంగా నమోదు చేయబడింది!</p>
+        <div class="success-order-id-box">
+          <span>Order ID</span>
+          <b id="successOrderId">KSS-2026-0001</b>
+        </div>
+        <div class="success-summary-grid" id="successSummaryDetails">
+          <!-- Populated dynamically -->
+        </div>
+        <p class="success-hint">
+          Your order details have been received by our shop team. We will review and confirm your order shortly.
+        </p>
+        <div class="success-actions">
+          <div class="success-actions-row">
+            <button type="button" class="btn outline-dark" id="successPrintBtn">🖨️ Print Slip</button>
+            <button type="button" class="btn whatsapp" id="successWhatsAppBtn">💬 Share on WhatsApp</button>
+          </div>
+          <button type="button" class="btn gold wide" id="successContinueBtn">Continue Shopping</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION CONTAINER -->
+  <div id="toastContainer" class="toast-container"></div>
+
+  <!-- JAVASCRIPT LOGIC -->
+  <script src="js/script.js"></script>
+</body>
+</html>
